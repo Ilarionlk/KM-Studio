@@ -84,7 +84,7 @@ Download the Universal DMG, verify the SHA-256, open it and drag **KM Studio.app
 
 ### Windows
 
-Download the ZIP matching your processor, verify the SHA-256, extract it to a permanent folder (e.g. `C:\Apps\KM Studio`) and run `KindleManga.exe` (or `Launch.bat`). The app is portable: no installer, no registry changes; settings live in `%APPDATA%\KindleManga`. SmartScreen may warn about an unsigned publisher — choose "More info → Run" only if you downloaded from the official release page and verified the checksum. Full steps: [INSTALL.md](INSTALL.md).
+Download the ZIP matching your processor, verify the SHA-256, extract it to a permanent folder (e.g. `C:\Apps\KM Studio`) and run `KMStudio.exe` (or `Launch.bat`). The app is portable: no installer, no registry changes; settings live in `%APPDATA%\KindleManga`. SmartScreen may warn about an unsigned publisher — choose "More info → Run" only if you downloaded from the official release page and verified the checksum. Full steps: [INSTALL.md](INSTALL.md).
 
 ## Application updates
 

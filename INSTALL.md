@@ -18,7 +18,7 @@ Updates: the app checks the signed feed `https://raw.githubusercontent.com/Ilari
 1. Download `KM-Studio-1.0.0-Windows-x64.zip` (Intel/AMD PCs) or `KM-Studio-1.0.0-Windows-ARM64.zip` (ARM64 PCs, e.g. Snapdragon laptops).
 2. Verify: `certutil -hashfile KM-Studio-1.0.0-Windows-x64.zip SHA256` (or `Get-FileHash`) and compare with `SHA256SUMS.txt`.
 3. Extract the zip to a permanent folder, e.g. `C:\Apps\KM Studio`. Keep the folder contents together — the app is self-contained (.NET runtime, engine DLL, Swift runtime, PDFium and VC++ runtime files are app-local; no installer, no VC++ redist, no registry changes).
-4. Run `KindleManga.exe` (or `Launch.bat`). Windows SmartScreen may warn about an unrecognized publisher because the release candidate is unsigned: choose **More info → Run** only if you downloaded from the official release page and verified the checksum.
+4. Run `KMStudio.exe` (or `Launch.bat`). Windows SmartScreen may warn about an unrecognized publisher because the release candidate is unsigned: choose **More info → Run** only if you downloaded from the official release page and verified the checksum.
 5. Requires Windows 11 24H2 or later (x64 or ARM64). Verified on Windows 11 ARM64 25H2; native x64 hardware run is pending (the x64 build passed architecture gates and an emulated launch).
 6. Settings and history live in `%APPDATA%\KindleManga`; deleting the app folder does not delete them. To move the app, move the folder and update any shortcuts.
 
