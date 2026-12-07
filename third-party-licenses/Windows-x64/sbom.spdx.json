@@ -1,0 +1,186 @@
+{
+ "spdxVersion": "SPDX-2.3",
+ "dataLicense": "CC0-1.0",
+ "SPDXID": "SPDXRef-DOCUMENT",
+ "name": "KM Studio 1.0.0 win-x64 license materials",
+ "documentNamespace": "https://kindle-manga.local/licenses/12.4b/win-x64",
+ "creationInfo": {
+  "creators": [
+   "Tool: Scripts/licenses/generate-notices.py"
+  ],
+  "created": "2026-12-08T00:00:00Z"
+ },
+ "packages": [
+  {
+   "SPDXID": "SPDXRef-libarchive",
+   "name": "libarchive",
+   "versionInfo": "3.8.11",
+   "licenseConcluded": "BSD-2-Clause AND BSD-3-Clause AND LicenseRef-libarchive-per-file",
+   "licenseDeclared": "BSD-2-Clause AND BSD-3-Clause AND LicenseRef-libarchive-per-file",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-liblzma",
+   "name": "liblzma (XZ Utils)",
+   "versionInfo": "5.8.4",
+   "licenseConcluded": "0BSD",
+   "licenseDeclared": "0BSD",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-zlib",
+   "name": "zlib",
+   "versionInfo": "1.3.1",
+   "licenseConcluded": "Zlib",
+   "licenseDeclared": "Zlib",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-swift-runtime",
+   "name": "Swift runtime/toolchain libraries",
+   "versionInfo": "6.4.3",
+   "licenseConcluded": "Apache-2.0",
+   "licenseDeclared": "Apache-2.0",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-foundation-icu",
+   "name": "Foundation ICU (_FoundationICU)",
+   "versionInfo": "ICU 76.1 (swift-6.4.3 Windows toolchain; verified from _FoundationICU.dll: icudt76 data name + 76.1 version strings; repo README matrix says 74.0 — binary evidence prevails)",
+   "licenseConcluded": "Unicode-DFS-2016 AND Apache-2.0",
+   "licenseDeclared": "Unicode-DFS-2016 AND Apache-2.0",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-avalonia",
+   "name": "Avalonia UI (все managed-пакеты 12.2.1)",
+   "versionInfo": "12.2.1",
+   "licenseConcluded": "MIT",
+   "licenseDeclared": "MIT",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-microcom",
+   "name": "MicroCom.Runtime",
+   "versionInfo": "0.11.7",
+   "licenseConcluded": "MIT",
+   "licenseDeclared": "MIT",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-tmds-dbus",
+   "name": "Tmds.DBus.Protocol",
+   "versionInfo": "0.94.1",
+   "licenseConcluded": "MIT",
+   "licenseDeclared": "MIT",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-skiasharp",
+   "name": "SkiaSharp (managed)",
+   "versionInfo": "3.119.4",
+   "licenseConcluded": "MIT",
+   "licenseDeclared": "MIT",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-harfbuzzsharp",
+   "name": "HarfBuzzSharp (managed)",
+   "versionInfo": "8.3.1.3",
+   "licenseConcluded": "MIT",
+   "licenseDeclared": "MIT",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-angle-natives",
+   "name": "Avalonia.Angle.Windows.Natives (libEGL/libGLESv2)",
+   "versionInfo": "2.1.27548.20260419",
+   "licenseConcluded": "BSD-3-Clause AND Apache-2.0",
+   "licenseDeclared": "BSD-3-Clause AND Apache-2.0",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-skiasharp-native",
+   "name": "SkiaSharp.NativeAssets.Win32 (libSkiaSharp)",
+   "versionInfo": "3.119.4",
+   "licenseConcluded": "MIT AND BSD-3-Clause",
+   "licenseDeclared": "MIT AND BSD-3-Clause",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-harfbuzzsharp-native",
+   "name": "HarfBuzzSharp.NativeAssets.Win32 (libHarfBuzzSharp)",
+   "versionInfo": "8.3.1.3",
+   "licenseConcluded": "MIT AND Old-MIT",
+   "licenseDeclared": "MIT AND Old-MIT",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-pdfium",
+   "name": "PDFium (pdfium.dll)",
+   "versionInfo": "160.0.8193.0 (chromium/8193)",
+   "licenseConcluded": "BSD-3-Clause AND Apache-2.0",
+   "licenseDeclared": "BSD-3-Clause AND Apache-2.0",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-pdfium-packaging",
+   "name": "PDFium prebuilt packaging (bblanchon/pdfium-binaries)",
+   "versionInfo": "chromium/8193",
+   "licenseConcluded": "MIT",
+   "licenseDeclared": "MIT",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-pdfium-vendored",
+   "name": "PDFium vendored third_party (agg23, bigint, cpu_features, dragonbox, fast_float, fp16, freetype, harfbuzz, highway, lcms, libopenjpeg, libtiff, llvm-libc, Noto fonts)",
+   "versionInfo": "chromium/8193",
+   "licenseConcluded": "per-component",
+   "licenseDeclared": "per-component",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-pdfium-externals",
+   "name": "PDFium DEPS externals (abseil, brotli, icu, libjpeg_turbo, libc++, libc++abi, libpng, zlib, skia, angle, partition_alloc, highway)",
+   "versionInfo": "chromium/8193 DEPS revisions",
+   "licenseConcluded": "per-component",
+   "licenseDeclared": "per-component",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-fonts",
+   "name": "Geologica 1.010 / Onest 2.001 / Sawarabi Gothic 20141215",
+   "versionInfo": "bundled",
+   "licenseConcluded": "OFL-1.1",
+   "licenseDeclared": "OFL-1.1",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  },
+  {
+   "SPDXID": "SPDXRef-hugeicons",
+   "name": "Hugeicons Free Stroke Rounded",
+   "versionInfo": "4.4.0",
+   "licenseConcluded": "MIT",
+   "licenseDeclared": "MIT",
+   "downloadLocation": "NOASSERTION",
+   "filesAnalyzed": false
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "bomFormat": "CycloneDX",
+ "specVersion": "1.5",
+ "version": 1,
+ "metadata": {
+  "timestamp": "2026-12-08T00:00:00Z",
+  "component": {
+   "type": "application",
+   "name": "KM Studio",
+   "version": "1.0.0"
+  }
+ },
+ "components": [
+  {
+   "type": "library",
+   "name": "libarchive",
+   "version": "3.8.11",
+   "licenses": [
+    {
+     "expression": "BSD-2-Clause AND BSD-3-Clause AND LicenseRef-libarchive-per-file"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "liblzma (XZ Utils)",
+   "version": "5.8.4",
+   "licenses": [
+    {
+     "expression": "0BSD"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "zlib",
+   "version": "1.3.1",
+   "licenses": [
+    {
+     "expression": "Zlib"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "Swift runtime/toolchain libraries",
+   "version": "6.4.3",
+   "licenses": [
+    {
+     "expression": "Apache-2.0"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "Foundation ICU (_FoundationICU)",
+   "version": "ICU 76.1 (swift-6.4.3 Windows toolchain; verified from _FoundationICU.dll: icudt76 data name + 76.1 version strings; repo README matrix says 74.0 — binary evidence prevails)",
+   "licenses": [
+    {
+     "expression": "Unicode-DFS-2016 AND Apache-2.0"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "Avalonia UI (все managed-пакеты 12.2.1)",
+   "version": "12.2.1",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "MicroCom.Runtime",
+   "version": "0.11.7",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "Tmds.DBus.Protocol",
+   "version": "0.94.1",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "SkiaSharp (managed)",
+   "version": "3.119.4",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "HarfBuzzSharp (managed)",
+   "version": "8.3.1.3",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "Avalonia.Angle.Windows.Natives (libEGL/libGLESv2)",
+   "version": "2.1.27548.20260419",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause AND Apache-2.0"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "SkiaSharp.NativeAssets.Win32 (libSkiaSharp)",
+   "version": "3.119.4",
+   "licenses": [
+    {
+     "expression": "MIT AND BSD-3-Clause"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "HarfBuzzSharp.NativeAssets.Win32 (libHarfBuzzSharp)",
+   "version": "8.3.1.3",
+   "licenses": [
+    {
+     "expression": "MIT AND Old-MIT"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "PDFium (pdfium.dll)",
+   "version": "160.0.8193.0 (chromium/8193)",
+   "licenses": [
+    {
+     "expression": "BSD-3-Clause AND Apache-2.0"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "PDFium prebuilt packaging (bblanchon/pdfium-binaries)",
+   "version": "chromium/8193",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "PDFium vendored third_party (agg23, bigint, cpu_features, dragonbox, fast_float, fp16, freetype, harfbuzz, highway, lcms, libopenjpeg, libtiff, llvm-libc, Noto fonts)",
+   "version": "chromium/8193",
+   "licenses": [
+    {
+     "expression": "per-component"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "PDFium DEPS externals (abseil, brotli, icu, libjpeg_turbo, libc++, libc++abi, libpng, zlib, skia, angle, partition_alloc, highway)",
+   "version": "chromium/8193 DEPS revisions",
+   "licenses": [
+    {
+     "expression": "per-component"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "Geologica 1.010 / Onest 2.001 / Sawarabi Gothic 20141215",
+   "version": "bundled",
+   "licenses": [
+    {
+     "expression": "OFL-1.1"
+    }
+   ]
+  },
+  {
+   "type": "library",
+   "name": "Hugeicons Free Stroke Rounded",
+   "version": "4.4.0",
+   "licenses": [
+    {
+     "expression": "MIT"
+    }
+   ]
+  }
+ ]
+}

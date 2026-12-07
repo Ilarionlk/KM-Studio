@@ -4,39 +4,46 @@
 
 **Manga converter for Kindle & e-readers**
 
-KM Studio is a free, closed-source desktop app for preparing manga and comics for Kindle and other e-readers. The native macOS and Windows apps use the custom MangaCore conversion engine to turn supported books and comic archives into files ready to transfer to a reader.
+KM Studio is a free, closed-source desktop app for preparing manga and comics for Kindle and other e-readers. The native macOS and Windows apps use the custom MangaCore conversion engine to turn supported books and comic archives into files ready to transfer to a reader. Current version: **1.0.0 (build 37)**.
 
-[Download](#download) · [Screenshots](#screenshots) · [Formats](#supported-formats) · [Installation](#installation) · [Support](#support-the-project)
+[Download](#download) · [Screenshots](#screenshots) · [Formats](#supported-formats) · [Installation](#installation) · [Updates](#application-updates) · [Support](#support-the-project)
 
 ## Download
 
-The first public release is coming soon. Each platform will have a dedicated download link once version 1.0.0 is available.
+Official downloads, release notes and SHA-256 checksums are hosted on [GitHub Releases](https://github.com/Ilarionlk/KM-Studio/releases). Verify every download against `SHA256SUMS.txt` attached to the release before installing.
 
-| Platform | Processor | Download |
-| --- | --- | --- |
-| macOS Universal | Apple Silicon and Intel | Coming soon |
-| Windows x64 | Intel and AMD | Coming soon |
-| Windows ARM64 | ARM64 | Coming soon |
+| Platform | Processor | Download | Size | Minimum OS | Type |
+| --- | --- | --- | --- | --- | --- |
+| macOS | Apple Silicon & Intel | [KM-Studio-1.0.0-macOS-Universal.dmg](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.0/KM-Studio-1.0.0-macOS-Universal.dmg) | 10 352 498 B (9.9 MiB) | macOS 15.1 | Universal DMG (app + MTP helper) |
+| Windows | Intel & AMD (x64) | [KM-Studio-1.0.0-Windows-x64.zip](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.0/KM-Studio-1.0.0-Windows-x64.zip) | 78 051 847 B (74.4 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
+| Windows | ARM64 / Snapdragon | [KM-Studio-1.0.0-Windows-ARM64.zip](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.0/KM-Studio-1.0.0-Windows-ARM64.zip) | 75 283 846 B (71.8 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
 
-[GitHub Releases](https://github.com/Ilarionlk/KM-Studio/releases) will host official downloads, release notes, and SHA-256 checksums.
+**Signing status (honest):** the macOS bundle is ad-hoc signed (no Developer ID certificate and no notarization); the Windows portable builds are unsigned (no Authenticode certificate). First-launch steps for Gatekeeper/SmartScreen are described in [INSTALL.md](INSTALL.md). The update feed is signed with a production Ed25519 key whose public part is pinned into both apps.
 
 ## Screenshots
 
-English-language screenshots from the app will be added here.
-<!-- Add approved, unmodified screenshots from the English interface here. Store them under assets/screenshots/. -->
+English interface, final 1.0.0 build, window reference 1580 × 1820 px at Retina 2× (aspect 79:91):
+
+| Dark | Light |
+| --- | --- |
+| ![macOS dark, books added](assets/screenshots/macos-dark-main.png) | ![macOS light, books added](assets/screenshots/macos-light-main.png) |
+| ![macOS dark, transfer queue](assets/screenshots/macos-dark-queue.png) | ![macOS light, transfer queue](assets/screenshots/macos-light-queue.png) |
+| ![macOS dark, update dialog](assets/screenshots/macos-dark-update.png) | ![macOS light, update dialog](assets/screenshots/macos-light-update.png) |
 
 ## Key features
 
 - Native macOS and Windows apps with the custom MangaCore conversion engine.
 - Batch conversion and export to eight formats.
-- Image optimization and original JPEG preservation without recompression in supported modes.
-- E-reader device profiles, page preview, and right-to-left or left-to-right reading order.
-- Direct Kindle transfer.
-- Light and dark themes.
-- Local processing with no telemetry. Free to use.
+- Image optimization for the target device, and original JPEG preservation without recompression in supported modes.
+- Seven Kindle device profiles with screen specifications and format recommendations; custom Kindle settings.
+- Reading-order editor with left-to-right and right-to-left support, cover handling and metadata.
+- Direct Kindle transfer over USB (MTP), with a transfer queue, optional transfer-after-conversion and transfer history.
+- Light and dark themes; resizable window (approved 790 × 910 pt envelope) with remembered size and position.
+- Signed update feed (Ed25519) with an in-app update dialog and honest error reporting.
+- Local processing with no telemetry. Free to use; every feature is available without donating.
 
 **Interface languages**  
-English, Japanese, Russian, German, French, Spanish, and Portuguese.
+English, Russian, Japanese, German, French, Spanish, and Portuguese (Brazil).
 
 ## Supported formats
 
@@ -53,38 +60,51 @@ English, Japanese, Russian, German, French, Spanish, and Portuguese.
 
 KM Studio is designed for image-based manga and comics. Support depends on how each file is structured. DRM-protected files and books that rely on complex reflowable text layouts are unsupported.
 
+## Image processing and Kindle optimization
+
+- Per-device page sizing and rendering based on the selected Kindle profile (screen resolution, color/grayscale, margin handling).
+- Quality-controlled recompression for processed exports; a "No compression" mode preserves original JPEG pages byte-for-byte where the format allows it.
+- Cover extraction and embedding, series/title metadata, and reading-direction aware page order.
+- Batch mode converts whole folders/archives of chapters into multi-part books ready for the reader.
+
 ## System requirements
 
-| Operating system | Supported processor architectures |
-| --- | --- |
-| macOS | Apple Silicon and Intel via one Universal build |
-| Windows | x64 (Intel and AMD) and ARM64 via separate builds |
+| Operating system | Minimum version (declared) | Architectures | Verified by the project |
+| --- | --- | --- | --- |
+| macOS | 15.1 | Apple Silicon & Intel (one Universal build) | macOS 26.6.2 / Apple Silicon: build, install, conversion of real collections, MTP transfer to a Kindle Paperwhite. Intel slice is built and packaged; native Intel hardware run is not yet verified. |
+| Windows | 11 24H2 | x64 and ARM64 (separate portable builds) | Windows 11 ARM64 25H2: native build, launch, conversion, UI acceptance. x64 build passed architecture gates and an emulated launch on the ARM64 test VM; native x64 hardware run is not yet verified. |
 
-Minimum OS versions and any additional system requirements will be confirmed with the first public release.
+Windows 10 consumer editions are not supported by the .NET 10 runtime used by the app. Earlier Windows 11 releases may run the app but are outside the declared support floor.
 
 ## Installation
 
 ### macOS
 
-Open the [Download](#download) section and choose **macOS Universal** when available. Verify the download against the SHA-256 checksum on the release page, then follow the macOS installation instructions included with that release.
+Download the Universal DMG, verify the SHA-256, open it and drag **KM Studio.app** to `/Applications`. Because the build is not notarized, Gatekeeper may require an explicit approval on first launch (right-click → Open, or System Settings → Privacy & Security → Open Anyway). Full steps: [INSTALL.md](INSTALL.md).
 
 ### Windows
 
-Open the [Download](#download) section and choose **Windows x64** or **Windows ARM64** for your PC. Verify the download against the SHA-256 checksum on the release page, then follow the Windows installation instructions included with that release.
+Download the ZIP matching your processor, verify the SHA-256, extract it to a permanent folder (e.g. `C:\Apps\KM Studio`) and run `KindleManga.exe` (or `Launch.bat`). The app is portable: no installer, no registry changes; settings live in `%APPDATA%\KindleManga`. SmartScreen may warn about an unsigned publisher — choose "More info → Run" only if you downloaded from the official release page and verified the checksum. Full steps: [INSTALL.md](INSTALL.md).
 
-### Application updates
+## Application updates
 
-KM Studio checks a signed update feed for newer versions and selects the matching download for your platform and processor architecture. Install the downloaded update manually.
+KM Studio checks a signed update feed for newer versions and selects the matching download for your platform and processor architecture:
+
+`https://raw.githubusercontent.com/Ilarionlk/KM-Studio/main/releases.json`
+
+Every feed payload is verified with an Ed25519 signature against a public key pinned into the app, and the artifact SHA-256 is checked before an update is offered. A missing feed or a failed verification is reported as an error, never as "up to date". Automatic checks are throttled to once per 24 hours and can be disabled. Install downloaded updates manually.
+
+## Known limitations
+
+- No Developer ID notarization (macOS) and no Authenticode signature (Windows) in 1.0.0; first-launch approval is required (see INSTALL.md).
+- Native Intel Mac and native x64 Windows runs are not yet hardware-verified; Windows Kindle transfer QA is pending (test-environment USB limitation). macOS MTP transfer is verified with a real Kindle.
+- Windows display scaling above 100% was not exercised in the test VM.
+- DRM-protected and complex reflowable-text books are unsupported by design.
+- The reading-order list is text-only; covers are shown in the Preview sheet.
 
 ## Privacy
 
-KM Studio processes and converts files locally on your device. It does not use telemetry or upload books to a remote server for conversion. The app may contact the distribution server to check for updates and open external links in your system browser.
-
-## Support the project
-
-KM Studio is free to use. Donations are optional and help support ongoing development. Every feature is available without donating.
-
-[Support on Boosty](https://boosty.to/ilarionlk/donate) · [Support on Lava.top](https://app.lava.top/ilarion?donate=open)
+KM Studio processes and converts files locally on your device. It does not use telemetry or upload books to a remote server for conversion. The only network contacts are the signed update check/download and external links opened in your browser. Details: [PRIVACY.md](PRIVACY.md).
 
 ## Bug reports and feature requests
 
@@ -92,7 +112,13 @@ Search [existing issues](https://github.com/Ilarionlk/KM-Studio/issues) before o
 
 ## Third-party licenses
 
-[Third-party notices and license materials](third-party-licenses/README.md) will be available with the first public release.
+[Third-party notices and license materials](third-party-licenses/README.md) are included with the release and in every distribution bundle (`THIRD_PARTY_NOTICES.md`, `LICENSES/`, SPDX/CycloneDX SBOMs). The LGPL-2.1 components (libmtp, libusb) ship with a relink kit so you can rebuild and relink the helper yourself. KM Studio's own source code is not published.
+
+## Support the project
+
+KM Studio is free to use. Donations are optional and help support ongoing development. Every feature is available without donating.
+
+[Support on Boosty](https://boosty.to/ilarionlk/donate) · [Support on Lava.top](https://app.lava.top/ilarion?donate=open)
 
 ## Trademark disclaimer
 
