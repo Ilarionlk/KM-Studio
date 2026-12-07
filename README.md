@@ -1,4 +1,4 @@
-<img src="assets/cover.webp" alt="KM Studio cover featuring the desktop app and a Kindle" width="100%">
+<img src="assets/Banner_01.jpg" alt="KM Studio cover featuring the desktop app and a Kindle" width="100%">
 
 # KM Studio
 
