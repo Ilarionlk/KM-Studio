@@ -14,9 +14,9 @@ Official downloads, release notes and SHA-256 checksums are hosted on [GitHub Re
 
 | Platform | Processor | Download | Size | Minimum OS | Type |
 | --- | --- | --- | --- | --- | --- |
-| macOS | Apple Silicon & Intel | [KM-Studio-1.0.0-macOS-Universal.dmg](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.0/KM-Studio-1.0.0-macOS-Universal.dmg) | 10 352 498 B (9.9 MiB) | macOS 15.1 | Universal DMG (app + MTP helper) |
-| Windows | Intel & AMD (x64) | [KM-Studio-1.0.0-Windows-x64.zip](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.0/KM-Studio-1.0.0-Windows-x64.zip) | 78 051 847 B (74.4 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
-| Windows | ARM64 / Snapdragon | [KM-Studio-1.0.0-Windows-ARM64.zip](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.0/KM-Studio-1.0.0-Windows-ARM64.zip) | 75 283 846 B (71.8 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
+| macOS | Apple Silicon & Intel | [KM-Studio-1.0.0-macOS-Universal.dmg](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.0/KM-Studio-1.0.0-macOS-Universal.dmg) | 10 918 798 B (10.4 MiB) | macOS 15.1 | Universal DMG (app + MTP helper) |
+| Windows | Intel & AMD (x64) | [KM-Studio-1.0.0-Windows-x64.zip](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.0/KM-Studio-1.0.0-Windows-x64.zip) | 78 051 385 B (74.4 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
+| Windows | ARM64 / Snapdragon | [KM-Studio-1.0.0-Windows-ARM64.zip](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.0/KM-Studio-1.0.0-Windows-ARM64.zip) | 75 283 261 B (71.8 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
 
 **Signing status (honest):** the macOS bundle is ad-hoc signed (no Developer ID certificate and no notarization); the Windows portable builds are unsigned (no Authenticode certificate). First-launch steps for Gatekeeper/SmartScreen are described in [INSTALL.md](INSTALL.md). The update feed is signed with a production Ed25519 key whose public part is pinned into both apps.
 
