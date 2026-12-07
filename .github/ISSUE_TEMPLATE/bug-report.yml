@@ -1,0 +1,46 @@
+name: Bug report
+description: Report a reproducible problem in KM Studio.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Remove personal information and local file paths from screenshots and logs. Only attach material you have permission to share.
+  - type: input
+    id: version
+    attributes:
+      label: KM Studio version
+      placeholder: Copy the version shown in the app
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Windows x64
+        - Windows ARM64
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include input and output formats, relevant conversion settings, and the device model where applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: Describe what you expected and what happened. Include the exact error message if one appeared.
+    validations:
+      required: true
