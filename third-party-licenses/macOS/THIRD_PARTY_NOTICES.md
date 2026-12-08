@@ -1,4 +1,4 @@
-# Third-party notices — KM Studio 1.0.0 (mac-universal)
+# Third-party notices — KM Studio 1.0.1 (mac-universal)
 
 Оригинальные тексты лицензий лежат в каталоге LICENSES/ рядом с этим файлом.
 Контрольные суммы — в SHA256SUMS.txt. Реестр версий и способов связывания ниже.

@@ -1,4 +1,4 @@
-# Third-party notices — KM Studio 1.0.0 (win-arm64)
+# Third-party notices — KM Studio 1.0.1 (win-arm64)
 
 Оригинальные тексты лицензий лежат в каталоге LICENSES/ рядом с этим файлом.
 Контрольные суммы — в SHA256SUMS.txt. Реестр версий и способов связывания ниже.

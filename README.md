@@ -4,7 +4,7 @@
 
 **Manga converter for Kindle & e-readers**
 
-KM Studio is a free, closed-source desktop app for preparing manga and comics for Kindle and other e-readers. The native macOS and Windows apps use the custom MangaCore conversion engine to turn supported books and comic archives into files ready to transfer to a reader. Current version: **1.0.0 (build 37)**.
+KM Studio is a free, closed-source desktop app for preparing manga and comics for Kindle and other e-readers. The native macOS and Windows apps use the custom MangaCore conversion engine to turn supported books and comic archives into files ready to transfer to a reader. Current version: **1.0.1 (build 38)** — [release notes](https://github.com/Ilarionlk/KM-Studio/releases/tag/v1.0.1).
 
 [Download](#download) · [Screenshots](#screenshots) · [Formats](#supported-formats) · [Installation](#installation) · [Updates](#application-updates) · [Support](#support-the-project)
 
@@ -14,9 +14,13 @@ Official downloads, release notes and SHA-256 checksums are hosted on [GitHub Re
 
 | Platform | Processor | Download | Size | Minimum OS | Type |
 | --- | --- | --- | --- | --- | --- |
-| macOS | Apple Silicon & Intel | [KM-Studio-1.0.0-macOS-Universal.dmg](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.0/KM-Studio-1.0.0-macOS-Universal.dmg) | 10 392 223 B (9.9 MiB) | macOS 15.1 | Universal DMG (app + MTP helper) |
-| Windows | Intel & AMD (x64) | [KM-Studio-1.0.0-Windows-x64.zip](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.0/KM-Studio-1.0.0-Windows-x64.zip) | 80 309 102 B (76.6 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
-| Windows | ARM64 / Snapdragon | [KM-Studio-1.0.0-Windows-ARM64.zip](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.0/KM-Studio-1.0.0-Windows-ARM64.zip) | 77 549 439 B (74.0 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
+| macOS | Apple Silicon & Intel | [KM-Studio-1.0.1-macOS-Universal.dmg](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.1/KM-Studio-1.0.1-macOS-Universal.dmg) | 10 415 258 B (9.9 MiB) | macOS 15.1 | Universal DMG (app + MTP helper) |
+| Windows | Intel & AMD (x64) | [KM-Studio-1.0.1-Windows-x64.zip](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.1/KM-Studio-1.0.1-Windows-x64.zip) | 78 080 585 B (74.5 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
+| Windows | ARM64 / Snapdragon | [KM-Studio-1.0.1-Windows-ARM64.zip](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.1/KM-Studio-1.0.1-Windows-ARM64.zip) | 75 312 150 B (71.8 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
+
+Windows builds are **self-contained**: the .NET runtime, the native engine, the Swift runtime,
+PDFium and the VC++ runtime ship inside the archive, so no separate .NET installation is needed
+and the app must never ask you to download a .NET Desktop Runtime.
 
 **Signing status (honest):** the macOS bundle is ad-hoc signed (no Developer ID certificate and no notarization); the Windows portable builds are unsigned (no Authenticode certificate). First-launch steps for Gatekeeper/SmartScreen are described in [INSTALL.md](INSTALL.md). The update feed is signed with a production Ed25519 key whose public part is pinned into both apps.
 
@@ -95,7 +99,7 @@ Every feed payload is verified with an Ed25519 signature against a public key pi
 
 ## Known limitations
 
-- No Developer ID notarization (macOS) and no Authenticode signature (Windows) in 1.0.0; first-launch approval is required (see INSTALL.md).
+- No Developer ID notarization (macOS) and no Authenticode signature (Windows) in 1.0.1; first-launch approval is required (see INSTALL.md).
 - Native Intel Mac and native x64 Windows runs are not yet hardware-verified; Windows Kindle transfer QA is pending (test-environment USB limitation). macOS MTP transfer is verified with a real Kindle.
 - Windows display scaling above 100% was not exercised in the test VM.
 - DRM-protected and complex reflowable-text books are unsupported by design.
