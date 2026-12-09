@@ -2,7 +2,7 @@
 
 ## macOS (Universal: Apple Silicon and Intel)
 
-1. Download `KM-Studio-1.0.1-macOS-Universal.dmg` from the [v1.0.1 release](https://github.com/Ilarionlk/KM-Studio/releases/tag/v1.0.1).
+1. Download `KM-Studio-1.0.1-macOS-Universal.dmg` from the [v1.0.1 release](https://github.com/Ilarionlk/KM-Studio-Kindle-Manga/releases/tag/v1.0.1).
 2. Verify the checksum: `shasum -a 256 KM-Studio-1.0.1-macOS-Universal.dmg` and compare with `SHA256SUMS.txt` on the release page.
 3. Open the DMG and drag **KM Studio.app** into `/Applications`. If an older KM Studio (or Kindle Manga) is installed, replace it; user settings and libraries are preserved (they live outside the bundle, in `~/Library/Application Support` / `UserDefaults` for the same bundle identifier).
 4. First launch: the release candidate is **ad-hoc signed, not notarized**. macOS Gatekeeper may say the app cannot be opened. Approve it explicitly:
@@ -11,7 +11,7 @@
    Do not disable Gatekeeper globally.
 5. Requires macOS 15.1 or later. Verified on macOS 26.6.2 (Apple Silicon); the Intel slice is included but not yet exercised on native Intel hardware.
 
-Updates: the app checks the signed feed `https://raw.githubusercontent.com/Ilarionlk/KM-Studio/main/releases.json` at most once per 24 h (can be disabled). When an update is offered, download it and replace the app bundle the same way; settings are preserved.
+Updates: the app checks the signed feed `https://raw.githubusercontent.com/Ilarionlk/KM-Studio-Kindle-Manga/main/releases.json` at most once per 24 h (can be disabled). When an update is offered, download it and replace the app bundle the same way; settings are preserved.
 
 ## Windows (x64 or ARM64 portable)
 
