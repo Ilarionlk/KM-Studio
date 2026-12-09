@@ -1,8 +1,8 @@
 <img src="assets/Banner_01.jpg" alt="KM Studio cover featuring the desktop app and a Kindle" width="100%">
 
-# KM Studio
+# KM Studio | Kindle Manga Converter
 
-**Manga converter for Kindle & e-readers**
+**Free manga and comic converter for Kindle & other e-readers**
 
 KM Studio is a free, closed-source desktop app for preparing manga and comics for Kindle and other e-readers. The native macOS and Windows apps use the custom MangaCore conversion engine to turn supported books and comic archives into files ready to transfer to a reader. Current version: **1.0.1 (build 38)** — [release notes](https://github.com/Ilarionlk/KM-Studio/releases/tag/v1.0.1).
 
