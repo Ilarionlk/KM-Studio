@@ -4,19 +4,19 @@
 
 **Free manga and comic converter for Kindle & other e-readers**
 
-KM Studio is a free, closed-source desktop app for preparing manga and comics for Kindle and other e-readers. The native macOS and Windows apps use the custom MangaCore conversion engine to turn supported books and comic archives into files ready to transfer to a reader. Current version: **1.0.1 (build 38)** — [release notes](https://github.com/Ilarionlk/KM-Studio/releases/tag/v1.0.1).
+KM Studio is a free, closed-source desktop app for preparing manga and comics for Kindle and other e-readers. The native macOS and Windows apps use the custom MangaCore conversion engine to turn supported books and comic archives into files ready to transfer to a reader. Current version: **1.0.1 (build 38)** — [release notes](https://github.com/Ilarionlk/KM-Studio-Kindle-Manga/releases/tag/v1.0.1).
 
 [Download](#download) · [Screenshots](#screenshots) · [Formats](#supported-formats) · [Installation](#installation) · [Updates](#application-updates) · [Support](#support-the-project)
 
 ## Download
 
-Official downloads, release notes and SHA-256 checksums are hosted on [GitHub Releases](https://github.com/Ilarionlk/KM-Studio/releases). Verify every download against `SHA256SUMS.txt` attached to the release before installing.
+Official downloads, release notes and SHA-256 checksums are hosted on [GitHub Releases](https://github.com/Ilarionlk/KM-Studio-Kindle-Manga/releases). Verify every download against `SHA256SUMS.txt` attached to the release before installing.
 
 | Platform | Processor | Download | Size | Minimum OS | Type |
 | --- | --- | --- | --- | --- | --- |
-| macOS | Apple Silicon & Intel | [KM-Studio-1.0.1-macOS-Universal.dmg](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.1/KM-Studio-1.0.1-macOS-Universal.dmg) | 10 415 258 B (9.9 MiB) | macOS 15.1 | Universal DMG (app + MTP helper) |
-| Windows | Intel & AMD (x64) | [KM-Studio-1.0.1-Windows-x64.zip](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.1/KM-Studio-1.0.1-Windows-x64.zip) | 78 080 585 B (74.5 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
-| Windows | ARM64 / Snapdragon | [KM-Studio-1.0.1-Windows-ARM64.zip](https://github.com/Ilarionlk/KM-Studio/releases/download/v1.0.1/KM-Studio-1.0.1-Windows-ARM64.zip) | 75 312 150 B (71.8 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
+| macOS | Apple Silicon & Intel | [KM-Studio-1.0.1-macOS-Universal.dmg](https://github.com/Ilarionlk/KM-Studio-Kindle-Manga/releases/download/v1.0.1/KM-Studio-1.0.1-macOS-Universal.dmg) | 10 415 258 B (9.9 MiB) | macOS 15.1 | Universal DMG (app + MTP helper) |
+| Windows | Intel & AMD (x64) | [KM-Studio-1.0.1-Windows-x64.zip](https://github.com/Ilarionlk/KM-Studio-Kindle-Manga/releases/download/v1.0.1/KM-Studio-1.0.1-Windows-x64.zip) | 78 080 585 B (74.5 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
+| Windows | ARM64 / Snapdragon | [KM-Studio-1.0.1-Windows-ARM64.zip](https://github.com/Ilarionlk/KM-Studio-Kindle-Manga/releases/download/v1.0.1/KM-Studio-1.0.1-Windows-ARM64.zip) | 75 312 150 B (71.8 MiB) | Windows 11 24H2 | Portable ZIP, self-contained |
 
 Windows builds are **self-contained**: the .NET runtime, the native engine, the Swift runtime,
 PDFium and the VC++ runtime ship inside the archive, so no separate .NET installation is needed
@@ -99,7 +99,7 @@ Download the ZIP matching your processor, verify the SHA-256, extract it to a pe
 
 KM Studio checks a signed update feed for newer versions and selects the matching download for your platform and processor architecture:
 
-`https://raw.githubusercontent.com/Ilarionlk/KM-Studio/main/releases.json`
+`https://raw.githubusercontent.com/Ilarionlk/KM-Studio-Kindle-Manga/main/releases.json`
 
 Every feed payload is verified with an Ed25519 signature against a public key pinned into the app, and the artifact SHA-256 is checked before an update is offered. A missing feed or a failed verification is reported as an error, never as "up to date". Automatic checks are throttled to once per 24 hours and can be disabled. Install downloaded updates manually.
 
@@ -117,7 +117,7 @@ KM Studio processes and converts files locally on your device. It does not use t
 
 ## Bug reports and feature requests
 
-Search [existing issues](https://github.com/Ilarionlk/KM-Studio/issues) before opening a [bug report or feature request](https://github.com/Ilarionlk/KM-Studio/issues/new/choose). GitHub Issues are public. Include only material you have permission to share.
+Search [existing issues](https://github.com/Ilarionlk/KM-Studio-Kindle-Manga/issues) before opening a [bug report or feature request](https://github.com/Ilarionlk/KM-Studio-Kindle-Manga/issues/new/choose). GitHub Issues are public. Include only material you have permission to share.
 
 ## Third-party licenses
 
