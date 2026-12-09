@@ -48,6 +48,12 @@ English interface, final 1.0.0 build, window reference 1580 × 1820 px at Retina
 **Interface languages**  
 English, Russian, Japanese, German, French, Spanish, and Portuguese (Brazil).
 
+## How to convert manga and comics for Kindle
+
+1. Open KM Studio on macOS or Windows and add your CBZ manga or comic archive.
+2. Choose your Kindle profile and export as AZW3 for USB transfer or EPUB for [Send to Kindle](https://www.amazon.com/sendtokindle).
+3. Transfer the exported book to your Kindle and open it from your library.
+
 ## Supported formats
 
 | Format | Input | Output |
